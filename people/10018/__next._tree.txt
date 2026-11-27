@@ -1,6 +1,6 @@
-:HL["/ico-perfiles-demo/_next/static/chunks/1-sz60hezrsi9.css","style"]
+:HL["/ico-perfiles-demo/_next/static/chunks/2cmg7igw1oh79.css","style"]
 :HL["/ico-perfiles-demo/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"10018","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"people","h":131168,"c":"$Q2"}]]
-0:{"b":"8VrTyAym4Dv050G6x-As7","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"0NrVRR_8tzXTN9fVwrN-k","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
